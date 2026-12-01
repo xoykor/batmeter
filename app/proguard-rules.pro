@@ -1,0 +1,2 @@
+-keep class com.xoykor.batmeter.model.** { *; }
+-dontwarn com.android.internal.os.PowerProfile

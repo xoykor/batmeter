@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Terminal positivo da bateria -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M46,24h16c1.1,0 2,0.9 2,2v4h-20v-4c0,-1.1 0.9,-2 2,-2z" />
+
+    <!-- Corpo principal da bateria -->
+    <path
+        android:fillColor="#111C30"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.4"
+        android:pathData="M35,30h38c2.8,0 5,2.2 5,5v44c0,2.8 -2.2,5 -5,5h-38c-2.8,0 -5,-2.2 -5,-5v-44c0,-2.8 2.2,-5 5,-5z" />
+
+    <!-- Nível interno de saúde (verde esmeralda até 82%) -->
+    <path
+        android:fillColor="#10B981"
+        android:fillAlpha="0.28"
+        android:pathData="M34,46h40v33c0,1.1 -0.9,2 -2,2h-36c-1.1,0 -2,-0.9 -2,-2z" />
+
+    <!-- Linha de precisão / ECG de capacidade dentro da célula -->
+    <path
+        android:strokeColor="#34D399"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M36,57 L43,57 L47,45 L53,68 L58,50 L62,57 L72,57" />
+
+    <!-- Indicador de carga parcial (arco sutil no topo) -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M42,35h24v3.2h-24z" />
+</vector>
